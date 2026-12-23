@@ -1,0 +1,5 @@
+# SIGETEX – archivos ignorados
+.env
+storage/*
+!storage/.gitkeep
+!storage/respaldos/.gitkeep
